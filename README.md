@@ -14,9 +14,8 @@
 
 *Additional 3 GPIOs for arbitrary user modifications. 
 
+ECAD Forge · [rev10 schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fefogtech%2Fendgame-trackball-hardware%2Fblob%2Fmain%2Ftrackball.kicad_sch&view=schematic) · [rev10 PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fefogtech%2Fendgame-trackball-hardware%2Fblob%2Fmain%2Ftrackball.kicad_pcb&view=pcb)
 
-On the [rev10 board](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fefogtech%2Fendgame-trackball-hardware%2Fblob%2Fmain%2Ftrackball.kicad_pcb&view=pcb), the three extra GPIOs are on pins 5–7 of the eight-pin FPC connector J2.
-The [schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fefogtech%2Fendgame-trackball-hardware%2Fblob%2Fmain%2Ftrackball.kicad_sch&view=schematic) maps pin 5 (`ARB1`) to P0.11, pin 6 (`ARB2`) to P0.15 and pin 7 (`ARB3`) to P0.20 on the nRF52833.
 
 <img width="945" height="1202" alt="image" src="./render.png" />
 
