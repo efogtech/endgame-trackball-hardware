@@ -14,6 +14,8 @@
 
 *Additional 3 GPIOs for arbitrary user modifications. 
 
+ECAD Forge · [rev10 schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fefogtech%2Fendgame-trackball-hardware%2Fblob%2Fmain%2Ftrackball.kicad_sch&view=schematic) · [rev10 PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fefogtech%2Fendgame-trackball-hardware%2Fblob%2Fmain%2Ftrackball.kicad_pcb&view=pcb)
+
 
 <img width="945" height="1202" alt="image" src="./render.png" />
 
